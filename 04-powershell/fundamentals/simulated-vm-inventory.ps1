@@ -5,7 +5,7 @@
 
 $VMCount = 1000
 
-$ReportPath = Join-Path $PSScriptRoot "..\reports"
+$ReportPath = Join-Path $PSScriptRoot "..\..\reports"
 
 New-Item -Path $ReportPath -ItemType Directory -Force |
     Out-Null
