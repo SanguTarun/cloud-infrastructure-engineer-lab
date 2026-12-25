@@ -32,6 +32,22 @@ For a production incident, answer in this order: **impact → scope → recent c
 4. [DevOps, Terraform and CI/CD — fundamentals and interviews](04-devops-terraform-cicd.md)
 5. [Evidence-based portfolio talking points and honest interview scripts](05-repository-evidence-and-interview-scripts.md)
 
+## Advanced guides — deeper preparation
+
+These extend the five foundational guides; study the ones relevant to your next role rather than treating them as daily homework.
+
+| No. | Guide | Scope |
+| --- | --- | --- |
+| 06 | [Advanced Azure Interviews](06-advanced-azure-interviews.md) | Azure IaaS design, production incidents, difficult follow-ups |
+| 07 | [Networking Master Guide](07-networking-master-guide.md) | OSI/TCP/IP, IP and CIDR, DNS, routes, security, VPN, load balancing, private endpoints, troubleshooting across cloud platforms |
+| 08 | [Complete AWS Guide for Azure Engineers](08-aws-complete-guide-for-azure-engineers.md) | **Dedicated full AWS platform guide**: accounts, EC2, S3/EBS, IAM, databases, monitoring, backup/DR, migration, serverless, IaC, security and AWS-versus-Azure differences; general networking theory remains in 07 |
+| 09 | [Azure Databricks — Platform and Operations](09-databricks-platform-and-operations.md) | Workspace/compute/ADLS/Unity Catalog, connectivity dependencies, failures |
+| 10 | [High-Pressure Interview Scenarios](10-pressure-interview-scenarios.md) | Challenging real-time incidents and interviewer follow-ups |
+| 11 | [Mock Interview Assessment](11-mock-interview-assessment.md) | Questions-first mock, scoring and weakness tracking |
+
+**Start with private endpoints:** [07 Networking Master Guide → Private Endpoint Deep Dive](07-networking-master-guide.md#private-endpoint-deep-dive).  
+**AWS is not just networking:** [08 Complete AWS Guide](08-aws-complete-guide-for-azure-engineers.md).
+
 ## Associated repositories
 
 | Repository | What it provides | What it does **not** establish |
