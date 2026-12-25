@@ -70,6 +70,18 @@ Get-Content .\04-powershell\fundamentals\01-variables.ps1
 
 Run administrative scripts only in a lab or an approved environment. PowerShell modules, permissions, and Azure authentication requirements vary by exercise.
 
+## Interview preparation — central notes
+
+For quick revision before Azure infrastructure and DevOps interviews, start with the **[interview preparation hub](docs/interview-preparation/README.md)**. It links to concise questions, troubleshooting scenarios, scripting/Git explanations, CI/CD/Terraform fundamentals, and project answers grounded in the actual repository files.
+
+- [Azure VMs and Windows Server](docs/interview-preparation/01-azure-iaas-windows.md)
+- [Troubleshooting, migration, backup and DR](docs/interview-preparation/02-scenarios-migration-dr.md)
+- [PowerShell scripts and Git](docs/interview-preparation/03-powershell-git.md)
+- [DevOps, Terraform and CI/CD](docs/interview-preparation/04-devops-terraform-cicd.md)
+- [Repository evidence and interview answers](docs/interview-preparation/05-repository-evidence-and-interview-scripts.md)
+
+**Low-pressure revision:** On busy days, answer three questions aloud; no new lab or commit is required. These are learning notes, not evidence of production deployments.
+
 ## Documentation and learning evidence
 
 - [Architecture notes](docs/architecture.md)
