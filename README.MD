@@ -82,6 +82,15 @@ For quick revision before Azure infrastructure and DevOps interviews, start with
 
 **Low-pressure revision:** On busy days, answer three questions aloud; no new lab or commit is required. These are learning notes, not evidence of production deployments.
 
+### Advanced interview guides (06–11)
+
+- [Advanced Azure infrastructure interviews](docs/interview-preparation/06-advanced-azure-interviews.md)
+- [Networking Master Guide — includes private endpoints](docs/interview-preparation/07-networking-master-guide.md)
+- [Complete AWS Guide for Azure Engineers](docs/interview-preparation/08-aws-complete-guide-for-azure-engineers.md)
+- [Azure Databricks platform and operations](docs/interview-preparation/09-databricks-platform-and-operations.md)
+- [High-pressure interview scenarios](docs/interview-preparation/10-pressure-interview-scenarios.md)
+- [Mock interview assessment](docs/interview-preparation/11-mock-interview-assessment.md)
+
 ## Documentation and learning evidence
 
 - [Architecture notes](docs/architecture.md)
